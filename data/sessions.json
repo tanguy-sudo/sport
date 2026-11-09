@@ -2592,5 +2592,217 @@
    }
   ],
   "body": "<p>Pour les 10 minutes qui suivent une séance de force ou de course. Aucun matériel nécessaire, à part un mur et un tapis.</p>\n<table><thead><tr><th>Zone</th><th>Mouvements</th><th>Durée</th></tr></thead><tbody>\n<tr><td>Jambes</td><td>Quadriceps, fessiers, ischio-jambiers, mollets</td><td>≈ 5 min</td></tr>\n<tr><td>Haut du corps</td><td>Pectoraux, triceps et épaule</td><td>≈ 2 min</td></tr>\n<tr><td>Dos et calme</td><td>Posture de l'enfant, respiration finale</td><td>≈ 1 min 30</td></tr>\n</tbody></table>\n<p><strong>Repère :</strong> l'étirement doit rester confortable, jamais douloureux. Respire lentement et relâche à chaque expiration.</p>\n<div class=\"note\"><strong>Quand les faire :</strong> juste après la séance, quand les muscles sont chauds.</div>"
+ },
+ {
+  "id": "hyrox-force",
+  "title": "Hyrox : force des stations",
+  "duration": "50-60 min",
+  "category": "force",
+  "home": false,
+  "tags": [
+   "Hyrox",
+   "Force",
+   "Salle"
+  ],
+  "lead": "6 stations travaillées une par une, avec la charge de la course",
+  "warmup": "5 min de rameur ou de vélo facile, mobilité des hanches et des épaules, une série légère sur la première station.",
+  "exercises": [
+   {
+    "name": "Poussée de traîneau (ou poussée de poids en marchant)",
+    "sets": 4,
+    "reps": "20 m",
+    "rest": 90
+   },
+   {
+    "name": "Tirage de traîneau (ou tirage de corde à la poulie)",
+    "sets": 3,
+    "reps": "20 m",
+    "rest": 90
+   },
+   {
+    "name": "Fentes marchées avec haltères",
+    "sets": 3,
+    "reps": "20 m",
+    "rest": 75
+   },
+   {
+    "name": "Wall balls",
+    "sets": 4,
+    "reps": "15-20",
+    "rest": 75
+   },
+   {
+    "name": "Farmer carry",
+    "sets": 3,
+    "reps": "40 m",
+    "rest": 75
+   },
+   {
+    "name": "Burpees broad jumps",
+    "sets": 3,
+    "reps": "10",
+    "rest": 60,
+    "log": false
+   }
+  ],
+  "intensity": "charge soutenue mais propre, 2 répétitions en réserve ; avance régulièrement sur les stations de déplacement.",
+  "noteTitle": "Rythme conseillé",
+  "note": "Une séance par semaine en préparation Hyrox, à placer à distance des séances de course intenses.",
+  "group": "library",
+  "body": "<p><strong>Échauffement :</strong> 5 min de rameur ou de vélo facile, mobilité des hanches et des épaules, une série légère sur la première station.</p>\n<table><thead><tr><th>Exercice</th><th>Séries × reps</th><th>Repos</th></tr></thead><tbody>\n<tr><td>Poussée de traîneau (ou poussée de poids en marchant)</td><td>4 × 20 m</td><td>90 s</td></tr>\n<tr><td>Tirage de traîneau (ou tirage de corde à la poulie)</td><td>3 × 20 m</td><td>90 s</td></tr>\n<tr><td>Fentes marchées avec haltères</td><td>3 × 20 m</td><td>75 s</td></tr>\n<tr><td>Wall balls</td><td>4 × 15-20</td><td>75 s</td></tr>\n<tr><td>Farmer carry</td><td>3 × 40 m</td><td>75 s</td></tr>\n<tr><td>Burpees broad jumps</td><td>3 × 10</td><td>60 s</td></tr>\n</tbody></table>\n<p><strong>Intensité :</strong> charge soutenue mais propre, 2 répétitions en réserve ; avance régulièrement sur les stations de déplacement.</p>\n<div class=\"note\"><strong>Rythme conseillé :</strong> Une séance par semaine en préparation Hyrox, à placer à distance des séances de course intenses.</div>\n<div class=\"note\"><strong>Charges de référence :</strong> en compétition, les charges dépendent de la catégorie (traîneau, wall ball, farmer carry, fentes). Commence plus léger que la charge officielle et monte par petits paliers.</div>"
+ },
+ {
+  "id": "hyrox-intervalles",
+  "title": "Hyrox : course et stations",
+  "duration": "~ 40 min",
+  "category": "cardio",
+  "home": false,
+  "group": "library",
+  "tags": [
+   "Hyrox",
+   "Cardio",
+   "Enchaînements"
+  ],
+  "lead": "4 enchaînements course + station, pour apprendre à courir fatigué",
+  "blocks": [
+   {
+    "title": "Échauffement",
+    "sec": 360,
+    "detail": "Footing facile, mobilité, 3 petites accélérations de 10 s"
+   },
+   {
+    "title": "Course 1/4",
+    "sec": 240,
+    "detail": "Allure Hyrox : soutenue mais tenable, RPE 7/10"
+   },
+   {
+    "title": "Station 1/4",
+    "sec": 120,
+    "detail": "Wall balls : reps régulières, pas de sprint"
+   },
+   {
+    "title": "Récupération 1/4",
+    "sec": 60,
+    "detail": "Marche lente ou allure très facile, respiration calme"
+   },
+   {
+    "title": "Course 2/4",
+    "sec": 240,
+    "detail": "Allure Hyrox : soutenue mais tenable, RPE 7/10"
+   },
+   {
+    "title": "Station 2/4",
+    "sec": 120,
+    "detail": "Fentes marchées lestées, pas longs et contrôlés"
+   },
+   {
+    "title": "Récupération 2/4",
+    "sec": 60,
+    "detail": "Marche lente ou allure très facile, respiration calme"
+   },
+   {
+    "title": "Course 3/4",
+    "sec": 240,
+    "detail": "Allure Hyrox : soutenue mais tenable, RPE 7/10"
+   },
+   {
+    "title": "Station 3/4",
+    "sec": 120,
+    "detail": "Rameur : 28 à 30 coups par minute, jambes d'abord"
+   },
+   {
+    "title": "Récupération 3/4",
+    "sec": 60,
+    "detail": "Marche lente ou allure très facile, respiration calme"
+   },
+   {
+    "title": "Course 4/4",
+    "sec": 240,
+    "detail": "Allure Hyrox : soutenue mais tenable, RPE 7/10"
+   },
+   {
+    "title": "Station 4/4",
+    "sec": 120,
+    "detail": "Farmer carry : épaules basses, pas rapides"
+   },
+   {
+    "title": "Récupération 4/4",
+    "sec": 60,
+    "detail": "Marche lente ou allure très facile, respiration calme"
+   },
+   {
+    "title": "Retour au calme",
+    "sec": 360,
+    "detail": "Marche puis footing très facile, étirements légers"
+   }
+  ],
+  "body": "<p>Le principe de l'Hyrox : courir, puis enchaîner sur une station sans temps mort. Garde une allure que tu peux tenir jusqu'au bout.</p>\n<table><thead><tr><th>Bloc</th><th>Durée</th><th>Détail</th></tr></thead><tbody>\n<tr><td>Échauffement</td><td>6 min</td><td>Footing facile, mobilité, 3 petites accélérations de 10 s</td></tr>\n<tr><td>4 × (course + station + récupération)</td><td>28 min</td><td>4 min de course, 2 min de station, 1 min de récupération</td></tr>\n<tr><td>Retour au calme</td><td>6 min</td><td>Marche puis footing très facile, étirements légers</td></tr>\n</tbody></table>\n<div class=\"note\"><strong>Choix des stations :</strong> une station par enchaînement : wall balls, fentes lestées, rameur, farmer carry. Change l'ordre à chaque séance.</div>\n<div class=\"note\"><strong>À ne pas cumuler :</strong> deux séances intenses par semaine au maximum, avec au moins un jour facile entre elles. Arrête-toi en cas de vertige ou de douleur thoracique.</div>"
+ },
+ {
+  "id": "hyrox-simulation",
+  "title": "Hyrox : simulation courte",
+  "duration": "~ 45 min",
+  "category": "cardio",
+  "home": false,
+  "group": "library",
+  "tags": [
+   "Hyrox",
+   "Cardio",
+   "Simulation"
+  ],
+  "lead": "4 courses et 4 stations, un format réduit de la compétition",
+  "blocks": [
+   {
+    "title": "Échauffement",
+    "sec": 420,
+    "detail": "Footing facile, mobilité des hanches, 3 accélérations de 10 s"
+   },
+   {
+    "title": "Course 1/4",
+    "sec": 300,
+    "detail": "Allure de course Hyrox, régulière, environ 1 km"
+   },
+   {
+    "title": "Poussée de traîneau",
+    "sec": 180,
+    "detail": "2 à 4 aller-retours de 12,5 m, charge modérée"
+   },
+   {
+    "title": "Course 2/4",
+    "sec": 300,
+    "detail": "Même allure que la première, ne pars pas trop vite"
+   },
+   {
+    "title": "Rameur",
+    "sec": 240,
+    "detail": "500 m, jambes d'abord puis dos et bras"
+   },
+   {
+    "title": "Course 3/4",
+    "sec": 300,
+    "detail": "Garde la régularité malgré la fatigue des jambes"
+   },
+   {
+    "title": "Farmer carry",
+    "sec": 120,
+    "detail": "100 m avec deux haltères ou kettlebells, épaules basses"
+   },
+   {
+    "title": "Course 4/4",
+    "sec": 300,
+    "detail": "Dernier kilomètre : accélère si tu peux"
+   },
+   {
+    "title": "Wall balls",
+    "sec": 240,
+    "detail": "50 répétitions, par séries de 10 à 15 si besoin"
+   },
+   {
+    "title": "Retour au calme",
+    "sec": 360,
+    "detail": "Marche puis footing très facile, étirements"
+   }
+  ],
+  "body": "<p>Format réduit de l'Hyrox (4 courses sur 8) pour tester ton allure et tes transitions. Les durées sont indicatives : si tu finis une station plus vite, enchaîne.</p>\n<table><thead><tr><th>Bloc</th><th>Durée</th><th>Détail</th></tr></thead><tbody>\n<tr><td>Échauffement</td><td>7 min</td><td>Footing facile, mobilité des hanches, 3 accélérations de 10 s</td></tr>\n<tr><td>Course 1/4</td><td>5 min</td><td>Allure de course Hyrox, régulière, environ 1 km</td></tr>\n<tr><td>Poussée de traîneau</td><td>3 min</td><td>2 à 4 aller-retours de 12,5 m, charge modérée</td></tr>\n<tr><td>Course 2/4</td><td>5 min</td><td>Même allure que la première, ne pars pas trop vite</td></tr>\n<tr><td>Rameur</td><td>4 min</td><td>500 m, jambes d'abord puis dos et bras</td></tr>\n<tr><td>Course 3/4</td><td>5 min</td><td>Garde la régularité malgré la fatigue des jambes</td></tr>\n<tr><td>Farmer carry</td><td>2 min</td><td>100 m avec deux haltères ou kettlebells, épaules basses</td></tr>\n<tr><td>Course 4/4</td><td>5 min</td><td>Dernier kilomètre : accélère si tu peux</td></tr>\n<tr><td>Wall balls</td><td>4 min</td><td>50 répétitions, par séries de 10 à 15 si besoin</td></tr>\n<tr><td>Retour au calme</td><td>6 min</td><td>Marche puis footing très facile, étirements</td></tr>\n</tbody></table>\n<div class=\"note\"><strong>Fréquence :</strong> une simulation toutes les 2 à 3 semaines, pas plus. Note ton ressenti pour comparer d'une fois sur l'autre.</div>\n<div class=\"note\"><strong>À ne pas cumuler :</strong> séance très intense : garde au moins 48 h avant la prochaine séance dure et arrête-toi en cas de vertige ou de douleur thoracique.</div>"
  }
 ]
